@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Palm type · thoughtful keyboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-container">
+        <div class="paper">
+            <div class="paper-label">write something</div>
+            <div class="word-display" id="wordDisplay" aria-live="polite"></div>
+            <div class="cursor-fake"></div>
+        </div>
+
+        <div class="suggestions-panel">
+            <div class="suggestions-label">suggestions</div>
+            <div class="suggestion-boxes" id="suggestionBoxes">
+                <button class="suggestion" data-suggestion="">—</button>
+                <button class="suggestion" data-suggestion="">—</button>
+                <button class="suggestion" data-suggestion="">—</button>
+            </div>
+        </div>
+
+        <div class="keyboard" id="keyboard" aria-label="on‑screen keyboard">
+            <!-- keys will be injected with JS -->
+        </div>
+
+        <div class="action-row">
+            <button class="action-btn" id="clearBtn">clear</button>
+            <button class="action-btn" id="spaceBtn">space</button>
+            <button class="action-btn" id="backspaceBtn">⌫ backspace</button>
+        </div>
+    </main>
+
+    <footer class="footnote">
+        <span>WORDUGESSTED</span>
+        <span>physical keyboard also works</span>
+        <span>300,000+ words</span>
+        
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
